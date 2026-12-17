@@ -48,3 +48,4 @@ Each demo runs locally. See the article folders for the corresponding snippets, 
 - 2021-07-08 · [Memento](articles/memento/) · [בלוג](https://hernan-yehuda.net/memento/)
 - 2021-07-05 · [Inversion of Control ו Dependency Injection](articles/ioc-and-dependency-injection/) · [בלוג](https://hernan-yehuda.net/ioc-and-dependency-injection/)
 - 2021-06-28 · [Decorator](articles/decorator/) · [בלוג](https://hernan-yehuda.net/decorator/)
+- 2021-06-28 · [CLEAN CODE  – כתיבת קוד שגם בני אדם יכולים לקרוא](articles/clean-code/) · [בלוג](https://hernan-yehuda.net/clean-code/)
