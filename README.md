@@ -46,3 +46,4 @@ Each demo runs locally. See the article folders for the corresponding snippets, 
 - 2022-07-29 · [Observer – גרסת הבמאי](articles/observer-directors-cut/) · [בלוג](https://hernan-yehuda.net/observer-directors-cut/)
 - 2021-07-13 · [איך עובד Linq ב- #C](articles/how-linq-works-csharp/) · [בלוג](https://hernan-yehuda.net/how-linq-works-csharp/)
 - 2021-07-08 · [Memento](articles/memento/) · [בלוג](https://hernan-yehuda.net/memento/)
+- 2021-07-05 · [Inversion of Control ו Dependency Injection](articles/ioc-and-dependency-injection/) · [בלוג](https://hernan-yehuda.net/ioc-and-dependency-injection/)
