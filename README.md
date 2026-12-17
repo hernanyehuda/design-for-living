@@ -32,3 +32,4 @@ Each demo runs locally. See the article folders for the corresponding snippets, 
 - 2026-11-23 · [תבנית Builder](articles/builder/) · [בלוג](https://hernan-yehuda.net/builder/)
 - 2026-11-19 · [מה חדש בשפת ‎C# 15‎?](articles/whats-new-csharp-15/) · [בלוג](https://hernan-yehuda.net/whats-new-csharp-15/)
 - 2026-11-17 · [תבנית Abstract Factory](articles/abstract-factory/) · [בלוג](https://hernan-yehuda.net/abstract-factory/)
+- 2026-11-16 · [תבנית Factory Method](articles/factory-method/) · [בלוג](https://hernan-yehuda.net/factory-method/)
