@@ -22,3 +22,4 @@ Each demo runs locally. See the article folders for the corresponding snippets, 
 - 2026-12-11 · [תבנית Chain of Responsibility](articles/chain-of-responsibility/) · [בלוג](https://hernan-yehuda.net/chain-of-responsibility/)
 - 2026-12-10 · [מתי כדאי להשאיר קוד כפול](articles/when-to-keep-duplicate-code/) · [בלוג](https://hernan-yehuda.net/when-to-keep-duplicate-code/)
 - 2026-12-09 · [תבנית Proxy](articles/proxy/) · [בלוג](https://hernan-yehuda.net/proxy/)
+- 2026-12-08 · [תבנית Flyweight](articles/flyweight/) · [בלוג](https://hernan-yehuda.net/flyweight/)
