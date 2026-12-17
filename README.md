@@ -43,3 +43,4 @@ Each demo runs locally. See the article folders for the corresponding snippets, 
 - 2026-09-16 · [למה string בשפת #C הוא Immutable?](articles/csharp-string-immutable/) · [בלוג](https://hernan-yehuda.net/csharp-string-immutable/)
 - 2026-09-16 · [תבנית Strategy בשפת #C: האם באמת צריך מחלקה לכל דבר?](articles/strategy-pattern-csharp/) · [בלוג](https://hernan-yehuda.net/strategy-pattern-csharp/)
 - 2024-07-08 · [עקרונות SOLID בתכנות מונחה עצמים](articles/solid-principles/) · [בלוג](https://hernan-yehuda.net/solid-principles/)
+- 2022-07-29 · [Observer – גרסת הבמאי](articles/observer-directors-cut/) · [בלוג](https://hernan-yehuda.net/observer-directors-cut/)
