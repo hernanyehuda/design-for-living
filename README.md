@@ -18,3 +18,4 @@ Each demo runs locally. See the article folders for the corresponding snippets, 
 
 - 2026-12-16 · [שירים, פרסומות ו-Union Types בשפת ‎C#‎](articles/csharp-union-types/) · [בלוג](https://hernan-yehuda.net/csharp-union-types/)
 - 2026-12-14 · [תבנית העיצוב Command – אפשר לקבל עוד חומוס?](articles/command/) · [בלוג](https://hernan-yehuda.net/command/)
+- 2026-12-13 · [לתכנן להרחבה בלי לממש את כל העתיד](articles/yagni-design-for-change/) · [בלוג](https://hernan-yehuda.net/yagni-design-for-change/)
