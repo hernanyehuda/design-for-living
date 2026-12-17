@@ -39,3 +39,4 @@ Each demo runs locally. See the article folders for the corresponding snippets, 
 - 2026-10-21 · [תבנית Repository: מה אנחנו באמת מפרידים מהקוד?](articles/repository-pattern/) · [בלוג](https://hernan-yehuda.net/repository-pattern/)
 - 2026-10-18 · [הכסף ירד מחשבון אחד. מה עם החשבון השני? להכיר את Unit of Work](articles/unit-of-work-two-accounts/) · [בלוג](https://hernan-yehuda.net/unit-of-work-two-accounts/)
 - 2026-10-14 · [להכיר את ABP דרך פעולה אחת: ביטול הזמנה](articles/abp-cancel-order/) · [בלוג](https://hernan-yehuda.net/abp-cancel-order/)
+- 2026-09-23 · [ההזמנה נשמרה, התשלום נתקע: איך מטפלים בתהליך שחוצה כמה מיקרוסרוויסים?](articles/order-saved-payment-stuck/) · [בלוג](https://hernan-yehuda.net/order-saved-payment-stuck/)
