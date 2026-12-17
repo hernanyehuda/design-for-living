@@ -37,3 +37,4 @@ Each demo runs locally. See the article folders for the corresponding snippets, 
 - 2026-11-08 · [להכיר את OpenMeter: מאירוע שימוש ועד ליתרה של הלקוח](articles/openmeter-architecture/) · [בלוג](https://hernan-yehuda.net/openmeter-architecture/)
 - 2026-10-25 · [לתכנן Rate Limiter מבוזר: מי סופר את הבקשות?](articles/distributed-rate-limiter/) · [בלוג](https://hernan-yehuda.net/distributed-rate-limiter/)
 - 2026-10-21 · [תבנית Repository: מה אנחנו באמת מפרידים מהקוד?](articles/repository-pattern/) · [בלוג](https://hernan-yehuda.net/repository-pattern/)
+- 2026-10-18 · [הכסף ירד מחשבון אחד. מה עם החשבון השני? להכיר את Unit of Work](articles/unit-of-work-two-accounts/) · [בלוג](https://hernan-yehuda.net/unit-of-work-two-accounts/)
