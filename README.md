@@ -1,0 +1,19 @@
+# Design for Living
+
+דוגמאות קוד מהבלוג של [ארנן יהודה](https://hernan-yehuda.net/). בכל תיקייה יש קישור למאמר, דוגמה עצמאית להרצה וקטעי הקוד לפי סדר הקריאה.
+
+## Quick start
+
+Install the .NET 11 SDK, clone this repository and run a sample from the root.
+
+```sh
+git clone https://github.com/hernanyehuda/design-for-living.git
+cd design-for-living
+dotnet run --project articles/csharp-union-types/demo
+```
+
+Each demo runs locally. See the article folders for the corresponding snippets, experiments and limitations.
+
+## מאמרים מהחדש לישן
+
+- 2026-12-16 · [שירים, פרסומות ו-Union Types בשפת ‎C#‎](articles/csharp-union-types/) · [בלוג](https://hernan-yehuda.net/csharp-union-types/)
