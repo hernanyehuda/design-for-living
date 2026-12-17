@@ -35,3 +35,4 @@ Each demo runs locally. See the article folders for the corresponding snippets, 
 - 2026-11-16 · [תבנית Factory Method](articles/factory-method/) · [בלוג](https://hernan-yehuda.net/factory-method/)
 - 2026-11-15 · [ניהול משימות ותזמון עם Hangfire](articles/hangfire-background-jobs/) · [בלוג](https://hernan-yehuda.net/hangfire-background-jobs/)
 - 2026-11-08 · [להכיר את OpenMeter: מאירוע שימוש ועד ליתרה של הלקוח](articles/openmeter-architecture/) · [בלוג](https://hernan-yehuda.net/openmeter-architecture/)
+- 2026-10-25 · [לתכנן Rate Limiter מבוזר: מי סופר את הבקשות?](articles/distributed-rate-limiter/) · [בלוג](https://hernan-yehuda.net/distributed-rate-limiter/)
