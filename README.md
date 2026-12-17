@@ -25,3 +25,4 @@ Each demo runs locally. See the article folders for the corresponding snippets, 
 - 2026-12-08 · [תבנית Flyweight](articles/flyweight/) · [בלוג](https://hernan-yehuda.net/flyweight/)
 - 2026-12-01 · [תבנית Facade](articles/facade/) · [בלוג](https://hernan-yehuda.net/facade/)
 - 2026-11-30 · [תבנית Composite](articles/composite/) · [בלוג](https://hernan-yehuda.net/composite/)
+- 2026-11-29 · [תבנית Bridge](articles/bridge/) · [בלוג](https://hernan-yehuda.net/bridge/)
