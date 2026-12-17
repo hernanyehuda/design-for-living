@@ -26,3 +26,4 @@ Each demo runs locally. See the article folders for the corresponding snippets, 
 - 2026-12-01 · [תבנית Facade](articles/facade/) · [בלוג](https://hernan-yehuda.net/facade/)
 - 2026-11-30 · [תבנית Composite](articles/composite/) · [בלוג](https://hernan-yehuda.net/composite/)
 - 2026-11-29 · [תבנית Bridge](articles/bridge/) · [בלוג](https://hernan-yehuda.net/bridge/)
+- 2026-11-28 · [תבנית Adapter](articles/adapter/) · [בלוג](https://hernan-yehuda.net/adapter/)
