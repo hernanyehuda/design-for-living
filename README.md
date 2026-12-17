@@ -28,3 +28,4 @@ Each demo runs locally. See the article folders for the corresponding snippets, 
 - 2026-11-29 · [תבנית Bridge](articles/bridge/) · [בלוג](https://hernan-yehuda.net/bridge/)
 - 2026-11-28 · [תבנית Adapter](articles/adapter/) · [בלוג](https://hernan-yehuda.net/adapter/)
 - 2026-11-25 · [תבנית Singleton](articles/singleton/) · [בלוג](https://hernan-yehuda.net/singleton/)
+- 2026-11-24 · [תבנית Prototype](articles/prototype/) · [בלוג](https://hernan-yehuda.net/prototype/)
