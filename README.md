@@ -34,3 +34,4 @@ Each demo runs locally. See the article folders for the corresponding snippets, 
 - 2026-11-17 · [תבנית Abstract Factory](articles/abstract-factory/) · [בלוג](https://hernan-yehuda.net/abstract-factory/)
 - 2026-11-16 · [תבנית Factory Method](articles/factory-method/) · [בלוג](https://hernan-yehuda.net/factory-method/)
 - 2026-11-15 · [ניהול משימות ותזמון עם Hangfire](articles/hangfire-background-jobs/) · [בלוג](https://hernan-yehuda.net/hangfire-background-jobs/)
+- 2026-11-08 · [להכיר את OpenMeter: מאירוע שימוש ועד ליתרה של הלקוח](articles/openmeter-architecture/) · [בלוג](https://hernan-yehuda.net/openmeter-architecture/)
